@@ -7,5 +7,5 @@ ccmanager is an application that store and manage cash, credit and debit card. T
 * HTML
 * Angular.js
 * WebSQL
-* Cordova Apache Framework
+* Apache Cordova Framework
 * Onsen Framework
